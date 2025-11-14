@@ -8,7 +8,7 @@
 //   if (word.length <= 2) return text;
 //   for (let i = 1; i < word.length - 1; i++) {
 //     word[i] = word[i].split("").reverse().join("");
-//   }
+//   }wh
 //   return word.join(" ");
 // };
 
